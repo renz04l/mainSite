@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+ <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0;url=/en"> <!-- Redirige subito a /en come default -->
-    <script>
-        // Funzione lingua del browser e reindirizzare
-        function redirectBasedOnLanguage() {
-            const userLang = navigator.language || navigator.userLanguage; // Rileva la lingua del browser
-            if (userLang.includes('en')) {
-                window.location.href = '/en'; //reindirizza a /en
-            } else {
-                window.location.href = '/it'; //reindirizza a /it
-            }
-        }
-
-        // Lancia il redirect quando il documento è pronto
-        document.addEventListener('DOMContentLoaded', redirectBasedOnLanguage);
-    </script>
-    <title>Redirecting...</title>
+    <title>Renzo's Site</title>
+    <link rel="icon" href="/assets/media/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="/assets/css/style.css">
 </head>
+
 <body>
-    <p>Redirecting to the appropriate language...</p>
+
+    <h1>Wellcome</h1>
+
+    <h3>The site is under slow and delayed construction!</h3>
+
+    <p>
+        Click on the link to download my <a href="cv.pdf" target="_blank">CV</a>.
+    </p>
+
+    <footer>
+        <p>This site doesn't use cookies or web trackers but only HTML pages, PDF files and other graphic and text formats.</p>
+    </footer>
+    
+
 </body>
 </html>
