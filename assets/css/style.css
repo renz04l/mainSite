@@ -26,17 +26,3 @@ footer {
     color: #666;
     margin-top: 50px;
 }
-
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-    margin: 20px 0;
-}
-
-iframe {
-    width: 80%;
-    height: 600px;
-    border: none;
-    margin-top: 20px;
-}
